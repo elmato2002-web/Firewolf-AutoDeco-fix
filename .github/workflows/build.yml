@@ -15,7 +15,7 @@ jobs:
           - name: Windows
             os: windows-latest
           - name: macOS
-            os: macos-latest
+            os: macos-26-intel
           - name: Android32
             os: ubuntu-latest
             target: Android32
